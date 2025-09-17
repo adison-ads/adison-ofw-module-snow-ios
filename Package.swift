@@ -12,15 +12,15 @@ let package = Package(
             targets: ["SnowOfwModule", "SnowOfwModuleTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/adison-ads/adison-offerwall-ios-sdk", exact: "3.14.2")
+        .package(url: "https://github.com/adison-ads/adison-offerwall-ios-sdk", exact: "3.16.4")
     ],
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "SnowOfwModule",
-            url: "https://github.com/adison-ads/adison-ofw-module-snow-ios/releases/download/0.12.0/SnowOfwModule.zip",
-            checksum: "84efd274bf79c2d0bb246f306a5e661a1d7252e240694b9ae9ab71ceea0c2de1"
+            url: "https://github.com/adison-ads/adison-ofw-module-snow-ios/releases/download/0.13.0/SnowOfwModule.zip",
+            checksum: "cc936345baaa92b6b2a2af362bf5cd40331ca171ea9469447554f7e412739aac"
         ),
         .target(
             name: "SnowOfwModuleTarget",
