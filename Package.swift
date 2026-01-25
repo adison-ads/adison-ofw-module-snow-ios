@@ -19,8 +19,8 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "SnowOfwModule",
-            url: "https://github.com/adison-ads/adison-ofw-module-snow-ios/releases/download/0.13.2/SnowOfwModule.zip",
-            checksum: "748b89f4d5f6a2c01a1bcecb861305b68c038f0dd5e09ef794f8902df081a7f0"
+            url: "https://github.com/adison-ads/adison-ofw-module-snow-ios/releases/download/0.13.4/SnowOfwModule.zip",
+            checksum: "3f5cf3ebe5756851bcaff506fc97c9a64658f8a8d3ace8441d305175d2637ce4"
         ),
         .target(
             name: "SnowOfwModuleTarget",
